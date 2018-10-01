@@ -6,13 +6,13 @@
 Clone the repository to a directory of your choosing:
 ```
 mkdir czero
-cd czero
-git clone git@github.com:sero2cash/go-sero.git
-git clone git@github.com:sero2cash/go-czero-import.git
+PATH_2_GOCZEROIMPORT=`pwd`
+git clone git@github.com:sero-cash/go-sero.git
+git clone git@github.com:sero-cash/go-czero-import.git
 ```
 Install latest distribution of Go (v1.7) if you don't have it already:
 
-[See instructions](https://github.com/sero2cash/go-sero/wiki/Installing-Go)
+[See instructions](https://github.com/sero-cash/go-sero/wiki/Installing-Go)
 
 Building ```gero``` requires Go and C++ compilers to be installed:
 
