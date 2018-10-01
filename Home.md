@@ -15,5 +15,3 @@ interesting application such as anonymous Token, anonymous bid etc. Once those a
 user's account, no one can get the transaction information except the owner of the accets.
 
 
-
-
