@@ -6,6 +6,7 @@
 Clone the repository to a directory of your choosing:
 ```
 mkdir czero
+cd czero
 PATH_2_GOCZEROIMPORT=`pwd`
 git clone git@github.com:sero-cash/go-sero.git
 git clone git@github.com:sero-cash/go-czero-import.git
