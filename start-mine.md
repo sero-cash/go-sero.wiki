@@ -13,61 +13,55 @@ git clone https://github.com/sero-cash/go-czero-import
 ```
 ## compile 
 ```$xslt
-cd go-sero
-make gero
+cd go-sero/build/package
+./package.sh
 ```
+it will generate geropackage.tar.gz for deploy.
 
-
-## run mine.sh
+## run startup gero
 ```$xslt
-cd build
-./mine.sh
+cp or scp geropackage.tar.gz to path where gero can run
+tar -xvf geropackage.tar.gz
+cd geropackage
 ```
-### steps to do when running mine.sh
-1. it will prompt you to accept default datadir where it will store informations of block chain
+steps to start gero and mine
 
-    just type return to accept the default datadir: **~/.datadir**
-2. it will prompt previous process of gero is still running , do you want to stop it 
+1. start gero
+```
+cd geropackage
+./startup-beta.sh(or ./startup-alpha.sh for testing)
+``` 
 
-    just type **yes** to let the script to kill previous running gero
-3. if you haven't create account before, then it will prompt you to input passwd to create account
+2. attach gero process
+```
+cd geropackage
+./attach
+```
 
-    type your **passwd** to create account    
-    retype to make your confirm the **passwd** without random mistake
-4. the mine.sh will create account and start mine on sero network
+3. in gero attach console, create miner account
+```
+personal.newAccount('YOUR_PASSWORD')
+```
 
-# experienced user
+record your account address(public key) and keep YOUR_PASSWORD in safe place!!!
 
-   with time go, experienced user can just use gero command line options to setup account and start mine
-## compile 
-is the same as above
-## start gero
-1. in ```go-sero/build/bin``` copy the gero to the directory you like to put
-2. ./gero --help to seek your options to run
-    then start the main process by following command
+4. if you start mining in beta net, please send email to gordon@sero.vip with the 
 
-    ```./gero --datadir=~/.datadir ......```
-    when gero main process is running then start to attach a console to it by following command
+account addres(public key) you got in step 3. to apply license
 
-    ```./gero --datadir=~/.datadir attach```
- 
-     you enter into the gero console connected with a living gero if you haven't create account, use following
-      
-     command to create it 
- 
-    ```$xslt
-    personal.newAccount()
-    ```
-    please keep the **password** and **account** ,please make a backup for the ~/.datadir/keystore often
-    
-    then begin to mine
-    
-    ```$xslt
-    miner.setSerobase("*******************") `the account just created
-    miner.start()
-    ```
+5. put license in geropackage/czero/data/license/BLIC.DATA
 
-3. check money earned by miner
-    ```$xslt
-    sero.getBalance("*********************") `the account you owned 
-    ```
+if there is no BLIC.DATA there, just create it and put the email's license string into it.
+
+6. in gero attach console , start up mining
+```
+cd geropackage
+./attach
+miner.setSeroBase("XXXXXXXXXXX") `the account you just created in step 3
+miner.start()
+
+```
+7. check money earned by miner
+```$xslt
+sero.getBalance("*********************") `the account you owned 
+```
