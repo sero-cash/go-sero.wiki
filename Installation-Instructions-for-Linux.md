@@ -31,11 +31,11 @@ for centos
 
 ```sudo yum install boost boost-devel boost-system boost-filesystem boost-thread```
 
-Finally, build the ```geth``` program using the following command.
+Finally, build the ```gero``` program using the following command.
 ```
 cd go-sero
 make gero
 ```
-You can now run build/bin/geth to start your node.
+You can now run build/bin/gero to start your node.
 
 **before start, please run `export LD_LIBRARY_PATH=${PATH_2_GOCZEROIMPORT}/go-czero-import/czero/lib`**

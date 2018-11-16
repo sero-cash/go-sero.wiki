@@ -30,4 +30,4 @@ Line Tools, and try again.
 ```
 xcode-select --install
 ```
-You can now run build/bin/geth to start your node.
+You can now run build/bin/gero to start your node.
