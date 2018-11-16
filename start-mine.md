@@ -11,7 +11,7 @@ git clone https://github.com/sero-cash/go-sero
 git clone https://github.com/sero-cash/go-czero-import
 
 ```
-## compile 
+## compile & package to gz 
 ```$xslt
 cd go-sero/build/package
 ./package.sh
@@ -35,7 +35,7 @@ cd geropackage
 2. attach gero process
 ```
 cd geropackage
-./attach
+./attach.sh
 ```
 
 3. in gero attach console, create miner account
@@ -56,11 +56,11 @@ if there is no BLIC.DATA there, just create it and put the email's license strin
 6. in gero attach console , start up mining
 ```
 cd geropackage
-./attach
+./attach.sh
 miner.setSeroBase("XXXXXXXXXXX") `the account you just created in step 3
 miner.start()
-
 ```
+
 7. check money earned by miner
 ```$xslt
 sero.getBalance("*********************") `the account you owned 
