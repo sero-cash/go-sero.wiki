@@ -49,7 +49,7 @@ record your account address(public key) and keep YOUR_PASSWORD in safe place!!!
 
 account addres(public key) you got in step 3. to apply license
 
-5. put license in geropackage/czero/data/license/BLIC.DATA
+5. put license in geropackage/data/keystore/license/BLIC.DATA
 
 if there is no BLIC.DATA there, just create it and put the email's license string into it.
 
